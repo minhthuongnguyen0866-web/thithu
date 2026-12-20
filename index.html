@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mộc &amp; Gốm · Kiểm tra thực hành</title>
+
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVBAR (1.0đ cùng Banner & Catalog) ================= -->
+
+  <header>
+    <!-- TODO: Xây dựng Navbar responsive có logo, menu điều hướng, counter số lượng giỏ hàng -->
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg bg white border-bottom shadow-sm">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2 fw-bold">
+            <img src="assets/images/logo.svg" alt="Logo Mộc & Gốm" width="40" height="40">
+              <span> Mộc & Gốm </span>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#banner">Trang chủ</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#catalog-section">Sản phẩm</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#cart-section">Giỏ hàng</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#checkout-section">Thanh toán</a>
+              </li>
+            </ul>
+            <a href="#cart-section" class="btn btn-outline-primary ms-lg-3 position-relative">
+              <i class="bi bi-cart"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+            </a>
+        </div>
+      </nav>
+     
+       
+
+    
+  </header>
+
+  <main class="container py-4">
+    <!-- ================= BANNER / HERO ================= -->
+    <section id="banner" class="mb-4">
+      <!-- TODO: Tạo banner có <h1>, đoạn mô tả ngắn và nút CTA cuộn tới #catalog-section -->
+    </section>
+
+    <!-- ================= CATALOG SẢN PHẨM ================= -->
+    <section id="catalog-section" class="mb-5">
+      <!-- TODO: Tạo tiêu đề khu vực, vùng lưới sản phẩm (#catalog) bằng Bootstrap Grid -->
+      <!-- (Mở rộng TH04): thêm ô tìm kiếm, lọc danh mục, sắp xếp và thông báo không tìm thấy -->
+    </section>
+
+    <!-- ================= GIỎ HÀNG (CART) & CHECKOUT FORM (1.0đ HTML) ================= -->
+    <div class="row g-4">
+      <section id="cart-section" class="col-lg-6">
+        <!-- TODO: Tạo vùng hiển thị giỏ hàng: danh sách món, nút +/-/xóa, làm trống, subtotal, tổng cộng -->
+      </section>
+
+      <section id="checkout-section" class="col-lg-6">
+        <!-- TODO: Tạo Checkout Form (novalidate): họ tên, SĐT, email, địa chỉ, thanh toán, điều khoản, nút Đặt hàng -->
+      </section>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="text-center py-4 mt-4 border-top">
+    <!-- TODO: Thông tin cửa hàng Mộc & Gốm -->
+  </footer>
+
+  <!-- TODO (Mở rộng TH04): Thêm Modal xem chi tiết sản phẩm và Toast thông báo nếu còn thời gian -->
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>

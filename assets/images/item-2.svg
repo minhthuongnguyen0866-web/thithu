@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8d5c4"/>
+      <stop offset="100%" stop-color="#b37b5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg2)"/>
+  <ellipse cx="320" cy="325" rx="95" ry="16" fill="#4a2c1d" opacity="0.24"/>
+  <path d="M292 92 H348 L340 148 Q405 210 380 298 Q320 326 260 298 Q235 210 300 148 Z" fill="#c96f4a"/>
+  <ellipse cx="320" cy="92" rx="28" ry="8" fill="#8f462a"/>
+  <path d="M266 235 Q320 250 374 235" fill="none" stroke="#f5e9dc" stroke-width="5" opacity="0.55"/>
+  <text x="320" y="376" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#3b2316">BÌNH HOA ĐẤT NUNG · MG-02</text>
+</svg>

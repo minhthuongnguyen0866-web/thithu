@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dce4d7"/>
+      <stop offset="100%" stop-color="#8fa389"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg3)"/>
+  <ellipse cx="320" cy="240" rx="185" ry="72" fill="#8c5a32"/>
+  <ellipse cx="320" cy="218" rx="185" ry="72" fill="#b87d4b"/>
+  <ellipse cx="320" cy="218" rx="156" ry="56" fill="#d19a66"/>
+  <path d="M190 218 Q320 245 450 218" fill="none" stroke="#a66e3d" stroke-width="3" opacity="0.45"/>
+  <path d="M210 198 Q320 220 430 198" fill="none" stroke="#a66e3d" stroke-width="2" opacity="0.4"/>
+  <text x="320" y="376" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#233326">KHAY GỖ SỒI TRÒN · MG-03</text>
+</svg>
